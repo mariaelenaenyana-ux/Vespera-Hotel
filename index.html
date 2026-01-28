@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Motmot Day Babi</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header Section -->
+        <header class="header">
+            <h1>💕 Happy Motmot Day Babi 💕</h1>
+            <p class="subtitle">Celebrating Our Monthsary</p>
+            <p class="date">January 29, 2026</p>
+            <p class="instruction">💌 Click on any picture to read the special letter 💌</p>
+        </header>
+
+        <!-- Gallery Section -->
+        <section class="gallery">
+            <div class="gallery-item cursor-pointer" onclick="openLetter(this)">
+                <div class="image-wrapper">
+                    <img src="pictures/1.jpeg" alt="Our first moment" onerror="this.src='https://via.placeholder.com/400x400/ff69b4/ffffff?text=Picture+1'">
+                    <div class="overlay">📖 Click to Read</div>
+                </div>
+                <div class="message">
+                    <h3>The Day</h3>
+                    <p> October 15 2025 </p>
+                    <p>From the moment I saw you sa dating app, and first na hi and hello.</p>
+                </div>
+            </div>
+
+            <div class="gallery-item cursor-pointer" onclick="openLetter(this)">
+                <div class="image-wrapper">
+                    <img src="pictures/2.jpg" alt="Our love grows" onerror="this.src='https://via.placeholder.com/400x400/ff1493/ffffff?text=Picture+2'">
+                    <div class="overlay">📖 Click to Read</div>
+                </div>
+                <div class="message">
+                    <h3>The Bus</h3>
+                    <p>Nagsugod og dungan sa pag uli haha.</p>
+                </div>
+            </div>
+
+            <div class="gallery-item cursor-pointer" onclick="openLetter(this)">
+                <div class="image-wrapper">
+                    <img src="pictures/3.jpg" alt="Together forever" onerror="this.src='https://via.placeholder.com/400x400/ff69b4/ffffff?text=Picture+3'">
+                    <div class="overlay">📖 Click to Read</div>
+                </div>
+                <div class="message">
+                    <h3>Red</h3>
+                    <p>Time stops when I'm with you. These moments are priceless and I treasure every single one hahah char ai rana pero maong red kay red man ang naa sa picture malamang.</p>
+                </div>
+            </div>
+
+            <div class="gallery-item cursor-pointer" onclick="openLetter(this)">
+                <div class="image-wrapper">
+                    <img src="pictures/4.jpg" alt="Love and care" onerror="this.src='https://via.placeholder.com/400x400/ff1493/ffffff?text=Picture+4'">
+                    <div class="overlay">📖 Click to Read</div>
+                </div>
+                <div class="message">
+                    <h3>Baon</h3>
+                    <p>di jud nako ni kalimtan.</p>
+                </div>
+            </div>
+
+            <div class="gallery-item cursor-pointer" onclick="openLetter(this)">
+                <div class="image-wrapper">
+                    <img src="pictures/5.jpg" alt="Our adventures" onerror="this.src='https://via.placeholder.com/400x400/ff69b4/ffffff?text=Picture+5'">
+                    <div class="overlay">📖 Click to Read</div>
+                </div>
+                <div class="message">
+                    <h3>Picture Together</h3>
+                    <p>Every picture with you is a new memory, a new reason to fall in love with you all over again yieeeee chula bi.</p>
+                </div>
+            </div>
+
+            <div class="gallery-item cursor-pointer" onclick="openLetter(this)">
+                <div class="image-wrapper">
+                    <img src="pictures/6.jpg" alt="Holding hands" onerror="this.src='https://via.placeholder.com/400x400/ff1493/ffffff?text=Picture+6'">
+                    <div class="overlay">📖 Click to Read</div>
+                </div>
+                <div class="message">
+                    <h3>Pasko</h3>
+                    <p>meet uncle and cousin.</p>
+                </div>
+            </div>
+
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>Made with love for the one I adore</p>
+            <p>January 28, 2026</p>
+        </footer>
+    </div>
+
+    <!-- Modal for Letter -->
+    <div id="letterModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeLetter()">&times;</span>
+            <div class="modal-letter">
+                <h2>💌 A Letter for You 💌</h2>
+                <div class="modal-body">
+                    <img id="modalImage" src="" alt="Letter Image" class="modal-image">
+                    <div id="letterText" class="modal-text"></div>
+                </div>
+                <p class="modal-footer">Ann Elizabeth Llido/Joshua S Adante</p>
+                <button class="close-btn" onclick="closeLetter()">Close</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Carousel Modal for Slideshow -->
+    <div id="carouselModal" class="modal carousel-modal">
+        <div class="carousel-container">
+            <span class="carousel-close" onclick="closeCarousel()">&times;</span>
+            
+            <div class="carousel-inner">
+                <img id="carouselImage" src="" alt="Slideshow">
+                <div class="carousel-overlay">
+                    <span id="carouselCounter">1 / 12</span>
+                </div>
+            </div>
+            
+            <div class="carousel-controls">
+                <button class="carousel-prev" onclick="prevCarousel()">❮ Prev</button>
+                <button class="carousel-play-pause" onclick="toggleCarousel()" id="playPauseBtn">⏸ Pause</button>
+                <button class="carousel-next" onclick="nextCarousel()">Next ❯</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
